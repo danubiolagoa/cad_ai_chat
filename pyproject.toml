@@ -1,0 +1,12 @@
+[project]
+name = "zwcad-mcp"
+version = "0.1.0"
+description = "CAD AI Chat for ZWCAD — Real-time MCP server and AI chat backend for ZWCAD 2025"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "pywin32>=306",
+    "openpyxl>=3.1.0",
+    "python-docx>=1.1.0",
+    "reportlab>=4.0.0",
+]
